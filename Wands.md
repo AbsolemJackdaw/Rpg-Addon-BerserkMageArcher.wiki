@@ -1,5 +1,7 @@
 #Wands
 
+For more specific details on spells, please see [Magic For Beginners](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Magic-For-Beginners)  
+
 Wands an their singularity :  
 
 First, craft an Arcane-Sensible Stick  
