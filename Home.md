@@ -1,4 +1,4 @@
-![](http://i.imgur.com/cZwMFqJ.png)
+![](http://i.imgur.com/0kLCHAl.png)
 # Berserker Mage Archer Addon
 
 This is an Addon for Rpg Inventory ! get Rpg Inventory [here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1287896)
@@ -120,6 +120,10 @@ Advanced Bow
 Short DrawBack
 ![](http://i.imgur.com/WCzlHTz.png)
 
-![Longer DrawBack](http://i.imgur.com/IhwBPQL.png)
+Longer DrawBack
 
-![Longest DrawBack](http://i.imgur.com/WFPmP6J.png)
+![](http://i.imgur.com/IhwBPQL.png)
+
+Longest DrawBack
+
+![](http://i.imgur.com/WFPmP6J.png)
