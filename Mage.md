@@ -1,9 +1,7 @@
 # Mage
 
-The Mage's weapon of a choice is a Wand.
+The Mage's weapon of choice is the [Wand](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Weapons)!
 
-A Shield Spell is planned for a futur update.
+Mages do not have shields yet, but a shield spell is planned for a futur update !
 
-Lord of the Arcane, Spells are the mage's weapon. These can all be found in the 'Magic for Beginners' book, written by Rebentar Stripitus.
-(fun fact, _Repente Stripitus_ is Latin for _sudden explosion_)
-Spells include Disarming and hurting the opponent, but also healing allies or yourself !
+Mages can refer to the book '[Magic For Beginner](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Magic-For-Beginners)' to learn how to use spells.
