@@ -1,3 +1,3 @@
 * [Berserker](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Berserker)
-* Mage
-* Archer
+* [Mage](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Mage)
+* [Archer](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Archer)
