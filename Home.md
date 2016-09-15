@@ -1,4 +1,4 @@
-![](http://i.imgur.com/0kLCHAl.png)
+![](http://i.imgur.com/tO8i7Yj.png)
 # Berserker Mage Archer Addon
 
 This is an Addon for Rpg Inventory ! get Rpg Inventory [here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1287896)
