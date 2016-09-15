@@ -1,6 +1,6 @@
 # BERSERKER
 
-The Berserker's Items of Choice are the Iron Thorn and Rage Breaker !  
+The Berserker's Items of Choice are the [Iron Thorn](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Shields) and Rage Breaker !  
 Berserkers are in touch with the bestial nature in humans and like to go on a rampage.
 
 When fully equipped with the Berserker's outfit, your weapon will gain a Knockback I bonus,
