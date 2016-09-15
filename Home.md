@@ -1,7 +1,7 @@
 # Berserker Mage Archer Addon
 
 ## Classes
-Berserker
+* Berserker
 * Mage
 * Archer
 
@@ -26,10 +26,13 @@ The RageBreaker gets a Knockback bonus if armor is worn, more if shield is worn 
 ###Pictures
 Iron Shield Plating
 ![](http://i.imgur.com/fzEEVo0.png)
+
 Iron Thorn
 ![](http://i.imgur.com/lLOfNXx.png)
+
 Rage Breaker (must be orange wool)
 ![](http://i.imgur.com/aWdjW31.png)
+
 Animal Hide (must be brown wool)
 ![](http://i.imgur.com/XehoK8a.png)
 
@@ -55,6 +58,7 @@ Craft an 'Arcane Sensible Stick' with one stick and two different items out of t
 * Rabbit's Foot
 * Chorus Fruit
 * Clown or Puffer Fish
+
 Then, enchant the Arcane Sensible Stick with Arcane Affinity and hold it in your hand.
 Every player has a different want based on the letters of their name 
 (one out of 16 wands, plus the core items they crafter the stick with)
@@ -62,12 +66,16 @@ Every player has a different want based on the letters of their name
 ### Pictures
 Arcane Cloth
 ![](http://i.imgur.com/6LSpRkM.png)
+
 Arcane Sensible Stick(with my own favourite core-items)
 ![](http://i.imgur.com/NsasSeR.png)
+
 Enchant it
 ![](http://i.imgur.com/V5iEVTv.png)
+
 Me with my own wand ! (cedar wood, one of 16 models)
 ![](http://i.imgur.com/qBZG9j5.png)
+
 The arcane book, for begining wizards
 ![](http://i.imgur.com/CFubOSC.png)
 
