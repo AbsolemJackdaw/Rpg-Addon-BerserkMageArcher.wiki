@@ -1,5 +1,3 @@
 [Home](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki)
-
-Classes
-
-Items
+[Classes](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Classes)
+[Items](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Items)
