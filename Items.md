@@ -4,4 +4,4 @@
 * [Shield Plating](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Shield-Plating)
 * [Craft Leather](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Craft-Leather)
 * [Weapons](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Weapons)
-* 
+* [Arcane Book](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Magic-For-Beginners)
