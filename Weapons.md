@@ -6,6 +6,7 @@ What is class armor without a weapon ? Like really ? Why does one wear armor in 
 The Berserker's Weapon of Choice ! Its weight allows for better skull bashing and thus expressing his rage !  
 (Wool has to be orange)  
 ![](https://camo.githubusercontent.com/46be2715d2a79e29f3bb0518f95574536b06e60d/687474703a2f2f692e696d6775722e636f6d2f6157646a5733312e706e67)  
+More info on the RageBreaker [here](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/RageBreaker)
 
 ## Wands
 Wands are a special choice of weapons ... Wood chosen to be channel the arcane powers of one's soul to the world !  
@@ -15,4 +16,5 @@ More on wand specifics [here](https://github.com/ArtixAllMighty/Rpg-Addon-Berser
 
 ## Advanced Bow
 Advanced Bows are the Archer's Weapon of choice.   
-![](https://camo.githubusercontent.com/19ba193414e8d28a64759fa8e4e7d30a0d31653b/687474703a2f2f692e696d6775722e636f6d2f3142656e7a74652e706e67)
+![](https://camo.githubusercontent.com/19ba193414e8d28a64759fa8e4e7d30a0d31653b/687474703a2f2f692e696d6775722e636f6d2f3142656e7a74652e706e67)  
+More info on the Advanced Bow [here](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Advanced-Bow)
