@@ -99,17 +99,22 @@ Bow has a faster draw back, average damage is higher then that of an arrow. can 
 
 ### Pictures
 Studded leather
+
 ![](http://i.imgur.com/7pPRq0r.png)
 
-![]()
+Wooden Shield Plate
 
 ![]()
 
-![]()
+Round Shield
 
 ![]()
 
+Advanced Bow
+
 ![]()
+
+Drawback short : normal arrow. Longer : 3-5 arrows, longest, Arrow Of Hell.
 
 ![]()
 
