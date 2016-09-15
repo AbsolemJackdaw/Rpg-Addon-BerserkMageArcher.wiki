@@ -1,3 +1,4 @@
+![](http://i.imgur.com/cZwMFqJ.png)
 # Berserker Mage Archer Addon
 
 This is an Addon for Rpg Inventory ! get Rpg Inventory [here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1287896)
@@ -100,16 +101,24 @@ It's hard to aim with arrow of hell... make sure to train !
 Bow has a faster draw back, average damage is higher then that of an arrow. can fire multiple arrows at once.
 
 ### Pictures
+Studded Leather
 
-![Studded Leather](http://i.imgur.com/7pPRq0r.png)
+![](http://i.imgur.com/7pPRq0r.png)
 
-![Wooden Shield Plate](http://i.imgur.com/Ye0xkWu.png)
+Wooden Shield Plate
 
-![Round Shield](http://i.imgur.com/XTnCfoK.png)
+![](http://i.imgur.com/Ye0xkWu.png)
 
-![Advanced Bow](http://i.imgur.com/1Benzte.png)
+Round Shield
 
-![Short DrawBack](http://i.imgur.com/WCzlHTz.png)
+![](http://i.imgur.com/XTnCfoK.png)
+
+Advanced Bow
+
+![](http://i.imgur.com/1Benzte.png)
+
+Short DrawBack
+![](http://i.imgur.com/WCzlHTz.png)
 
 ![Longer DrawBack](http://i.imgur.com/IhwBPQL.png)
 
