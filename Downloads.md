@@ -12,4 +12,4 @@ By doing this, you will support the original creator (me) for his hard work on t
 
 ## Older Downloads
 
-Currently unavailable.
+[Download 1.7](http://adf.ly/1PtUwu)
