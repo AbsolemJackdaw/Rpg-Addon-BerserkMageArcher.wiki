@@ -4,7 +4,7 @@ For more specific details on spells, please see [Magic For Beginners](https://gi
 
 Wands an their singularity :  
 
-First, craft an Arcane-Sensible Stick  
+First, craft an Arcane-Sensible Stick _(it is very important you craft it. it needs the core items)_  
 
 Here's a List of items that are concidered to contain arcane power  
 * Gold 
