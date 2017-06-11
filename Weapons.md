@@ -20,6 +20,6 @@ Advanced Bows are the Archer's Weapon of choice.
 More info on the Advanced Bow [here](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Advanced-Bow)
 
 ## CrossBow  
-Crossbows can be used by anyone, but are mroe efficient in the hands of an archer.  
+Crossbows can be used by anyone, but are more efficient in the hands of an archer.  
 ![](http://i.imgur.com/1FYXziy.png)  
 more info on the Crossbow [here]()
