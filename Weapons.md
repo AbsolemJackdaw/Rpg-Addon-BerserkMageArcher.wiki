@@ -22,4 +22,4 @@ More info on the Advanced Bow [here](https://github.com/ArtixAllMighty/Rpg-Addon
 ## CrossBow  
 Crossbows can be used by anyone, but are more efficient in the hands of an archer.  
 ![](http://i.imgur.com/1FYXziy.png)  
-more info on the Crossbow [here]()
+more info on the Crossbow [here](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Crossbow)
