@@ -18,3 +18,8 @@ More on wand specifics [here](https://github.com/ArtixAllMighty/Rpg-Addon-Berser
 Advanced Bows are the Archer's Weapon of choice.   
 ![](https://camo.githubusercontent.com/19ba193414e8d28a64759fa8e4e7d30a0d31653b/687474703a2f2f692e696d6775722e636f6d2f3142656e7a74652e706e67)  
 More info on the Advanced Bow [here](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Advanced-Bow)
+
+## CrossBow  
+Crossbows can be used by anyone, but are mroe efficient in the hands of an archer.  
+![](http://i.imgur.com/1FYXziy.png)  
+more info on the Crossbow [here]()
