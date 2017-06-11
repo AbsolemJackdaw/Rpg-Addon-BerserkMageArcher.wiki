@@ -1,6 +1,6 @@
 # Crossbow
 
-Crossbows use a [Darts]() as ammo. 
+Crossbows use a [Darts](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Arrows) as ammo. 
 
 The crossbow has as much uses as a regular bow.
 However, he guarantees a straight shot, and the same amount of damage on every shot.
