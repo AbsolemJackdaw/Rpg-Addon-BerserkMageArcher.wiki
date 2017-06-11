@@ -3,6 +3,9 @@
 The advanced bow can be very usefull in the hands of a skilled archer !  
 It has a faster drawback then regular bows and more accuracy, improving both flight and power of the arrows shot !
 
+The advanced bow uses [vanilla arrows](http://minecraft.gamepedia.com/Arrow).  
+Alternative recipes are available with this mod installed : [Arrows](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Arrows)   
+
 ![](http://i.imgur.com/wjR7XmJ.png)  
 
 
