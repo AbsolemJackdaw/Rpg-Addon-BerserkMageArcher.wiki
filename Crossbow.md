@@ -1,10 +1,9 @@
-# Crossbow
 
-Crossbows use a [Darts](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Arrows) as ammo. 
+Crossbows use [Darts](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Arrows) as ammo. 
 
 The crossbow has as much uses as a regular bow.
 However, he guarantees a straight shot, and the same amount of damage on every shot.
-In contrary to bows, wehre criticals are triggered by a correct amount of pulling back the bowstring, the crossbow has a chance in 3 of having a critical hit.  
+In contrary to bows, where criticals are triggered by a correct amount of pulling back the bowstring, the crossbow has a chance in 3 of having a critical hit.  
 
 ![](http://i.imgur.com/YN0ANER.png)  
 
