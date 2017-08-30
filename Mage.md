@@ -1,6 +1,6 @@
 # Mage
 
-Mages use [Wands](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Weapons) to cast a diversity of [Spells](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Spells).
+Mages use [Wands](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Wands) to cast a diversity of [Spells](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Spells).
 They use [Arcane Cloth](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Craft-Leather) to craft their armor.  
 
 Mages do not use physical shields. That's what they have got spells for !
