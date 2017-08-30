@@ -1,11 +1,12 @@
 # BERSERKER
 
-The Berserker's Items of Choice are the [Iron Thorn](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Shields) and [Rage Breaker](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Weapons) !   
+Berserkers use the [Iron Thorn](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Shields) to protect themself (eventhough he prefers raw, direct hits).  
+The [Rage Breaker](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Weapons) is his favourite weapons. Heavy damage, long swing, and the best part: he can smack it on the ground to make his foes flying off.
 
 They Use [Animal Hides](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Craft-Leather) to craft their armor.  
  
-Berserkers are in touch with the bestial nature in humans and like to go on a rampage.
+Berserkers are in touch with their bestial nature and like go on a rampage when they're down on health ...
 
 
-
+![](http://i.imgur.com/Y2qBmSZ.png)
 
