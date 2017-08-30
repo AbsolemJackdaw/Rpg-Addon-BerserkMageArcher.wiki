@@ -1,3 +1,4 @@
+![](http://i.imgur.com/1FYXziy.png)  
 
 Crossbows use [Darts](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Arrows) as ammo. 
 
