@@ -8,7 +8,7 @@ Some of them are focused on pvp, some on pve. The mod is a great addition if you
 
 
 * Do you prefer playing with bruth force ? Is your weapon your only answer ? Do you have more muscle then brain ?  Using a giant hammer and animal hides, the [Berserker](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Berserker) strips down all defenses from enemies and pummels them into the beyond.
-* Do you prefer being stealthy ? Attack from a safe distance ? Discover the [Archer]() and his new bows to mow down enemies !
+* Do you prefer being stealthy ? Attack from a safe distance ? Discover the [Archer](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Archer) and his new bows to mow down enemies !
 * Do you rather feel attracted to the arcane ? Is creating your own unique wand what you want to do ? Is speaking spells and surprising your foes what you prefer ? Discover the [Mage](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Mage) and dive into the arcane and alchemy !
 
 
