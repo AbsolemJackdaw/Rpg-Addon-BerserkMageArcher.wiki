@@ -1,6 +1,10 @@
-#Archer
 
-The Archer's weapon of choice is the [Advanced Bow](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Weapons).  
+Archers can use an [Advanced Bow](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Weapons) to shoot either stronger arrows (the pull back is heavier), or a side ways multishot.  
+
 He likes to wear a small [Round Shield](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Shields) to enforce his archery powers.  
+
 Archers use [Studded Leather](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Craft-Leather) to craft their armor.  
+
 The shield can provide a minimum of defense when needed.
+
+![](http://i.imgur.com/H3L9ybX.png)
