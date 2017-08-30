@@ -1,12 +1,14 @@
-#Wands
+![](https://camo.githubusercontent.com/8d780b6e0890a252fd0489d9b39c79d046060672/687474703a2f2f692e696d6775722e636f6d2f4e7361735365522e706e67)
 
-For more specific details on spells, please see [Magic For Beginners](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Magic-For-Beginners)  
+For more specific details on spells, please see [Magic For Beginners](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Magic-For-Beginners), [Spells](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki/Spells)  
 
-Wands an their singularity :  
+## Wands an their singularity  
+
+### /!\ These steps must be followed. You cannot take an arcane sensible stick from creative inventory and enchant it. it will NOT work. You cannot use finished wands out of the creative inventory. They will create bad spells. (seriously, its coded that way)
 
 First, craft an Arcane-Sensible Stick _(it is very important you craft it. it needs the core items)_  
 
-Here's a List of items that are concidered to contain arcane power  
+__Here's a List of items that are concidered to contain arcane power__  
 * Gold 
 * Glistering Melon
 * Emerald,
@@ -24,14 +26,22 @@ Here's a List of items that are concidered to contain arcane power
 (Rabbits foot and Gold Nugget are my personal favourit)  
 ![](https://camo.githubusercontent.com/8d780b6e0890a252fd0489d9b39c79d046060672/687474703a2f2f692e696d6775722e636f6d2f4e7361735365522e706e67)  
 
-Then try to enchant your Arcane Sensible Stick !
-A minimum of 5 experience levels is required to find it. so one or two bookshelfs should be enough to have a 100% chance of being able to enchant it with _Arcane Affinity_ . Be Carefull ! Unbreaking lurks in between these enchantments as well !  
+You then need to enchant your Arcane Sensible Stick !
+
+_A minimum of 5 experience levels is required to find it. so one or two bookshelfs should be enough to have a 100% chance of being able to enchant it with Arcane Affinity. Be Carefull ! Unbreaking lurks in between these enchantments as well !_   
+
 ![](https://camo.githubusercontent.com/67b488e1d0e90a45d85454efda293ec1439f0616/687474703a2f2f692e696d6775722e636f6d2f563569455654762e706e67)
 
-Holding the enchanted Arcane Sensible Stick in your hand should be enough for it to transform into your very own, unique wand !
+Holding the enchanted Arcane Sensible Stick in your hand should be enough for it to transform into your very own, unique wand !  
 
+_(this wand was made in the dev environement with chorus fruit and a clown fish)_  
+![](http://i.imgur.com/wE3rfw8.png)
 
-
+__Enchant Info :__
+* The enchantment 'Arcane Affinity' goes by the registry name of 'wand_enchantment'.
+* It is only used on Arcane Sensible sticks to transform said stick into a new item, the wand, and copy over nbt invisible to the end user (> it hasn't been added to the tooltip).
+* the enchantment cannot, should not be able to be combined, nor figure on a book. It's maximum level is 1.  
+If any of these things does not match with what you see in-game, please file a report in the issue tracker. thank you !!
 
 
 
