@@ -19,3 +19,5 @@ or start exploring here :
 [Download](https://minecraft.curseforge.com/projects/class-armor-berserker-mage-and-archer/files)
 
 This mod was goes great with Rpg Inventory ! Check it out [here](https://github.com/ArtixAllMighty/Rpg-Inventory-2016/wiki)  
+
+### /!\ Note : the term 'Class' is defined by the set of armor you wear. 'Classes' are determined by waring all 4 armor class pieces, and 'Shielded Classes' are determined as 4 armor pieces of the class + the apropriate class shield. Most of the items only work if you are fully equiped as a 'Class', if not all.
