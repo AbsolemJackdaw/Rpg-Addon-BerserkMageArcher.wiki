@@ -1,4 +1,4 @@
-![](https://camo.githubusercontent.com/46be2715d2a79e29f3bb0518f95574536b06e60d/687474703a2f2f692e696d6775722e636f6d2f6157646a5733312e706e67)  
+![](https://i.imgur.com/m2fNvpq.png)  
 
 No weapon has ever been so easy to use.
 
