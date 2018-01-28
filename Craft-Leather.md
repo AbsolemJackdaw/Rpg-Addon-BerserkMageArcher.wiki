@@ -5,7 +5,7 @@ They are made of one leather and a diversity of materials to obtain a new leathe
 
 ## Animal Hides
 Animal Hides are the Berserker's leather of choice.  
-![](https://camo.githubusercontent.com/1cb26cf17110f1a78e5b5327888ed3c02e96df78/687474703a2f2f692e696d6775722e636f6d2f5865686f4b38612e706e67)
+![](https://i.imgur.com/A3cUZpq.png)
 
 ## Arcane Cloth
 Lapis Lazuli has been used for a long time in Minecraft as enchantment-aid, so it must have magical properties, right ?  
